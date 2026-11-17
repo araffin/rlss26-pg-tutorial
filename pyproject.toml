@@ -12,14 +12,14 @@ dynamic = ["version"]
 authors = [{ name = "Antonin Raffin", email = "antonin.raffin@dlr.de" }]
 description = "Policy gradient tutorial for RL summer school"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
 ]
@@ -84,8 +84,8 @@ rl = [
 [tool.ruff]
 # Same as Black.
 line-length = 127
-# Assume Python 3.10
-target-version = "py310"
+# Assume Python 3.11
+target-version = "py311"
 
 [tool.ruff.lint]
 # See https://beta.ruff.rs/docs/rules/
@@ -102,7 +102,7 @@ max-complexity = 15
 
 [tool.black]
 line-length = 127
-target-version = ["py310"]
+target-version = ["py311"]
 
 [tool.mypy]
 ignore_missing_imports = true
