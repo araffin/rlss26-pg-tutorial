@@ -7,7 +7,7 @@ This tutorial covers direct policy search methods for RL, including black-box op
 
 Website: https://rlsummerschool.com/
 
-Slides: https://araffin.github.io/slides/rlss26-bbo-pg/
+Slides: https://araffin.github.io/slides/bbo-pg-stuttgart26/
 
 Stable-Baselines3 repo: https://github.com/DLR-RM/stable-baselines3
 
