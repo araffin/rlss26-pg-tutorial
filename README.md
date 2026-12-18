@@ -9,6 +9,8 @@ Website: https://rlsummerschool.com/
 
 Slides: https://araffin.github.io/slides/bbo-pg-stuttgart26/
 
+Video: https://youtu.be/hG-ZehKSJBY
+
 Stable-Baselines3 repo: https://github.com/DLR-RM/stable-baselines3
 
 RL Summer School 2026: https://2026.rlsummerschool.com/
